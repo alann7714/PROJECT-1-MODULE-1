@@ -1,5 +1,4 @@
-Healthcare Data Analysis and Insights
-Overview
+
 This project presents a comprehensive healthcare data analysis aimed at understanding patient health profiles, medical histories, and associated healthcare costs. Using Excel, the project involved rigorous data cleaning, transformation, and exploration to uncover insights that support informed decision-making for healthcare providers and policymakers(done in a sample data).
 Dataset Description
 The analysis integrates three tables—Customer Names, Medical Examinations, and Hospitalization Details—linked by Customer ID. Key variables include demographic details, medical conditions (BMI, HbA1C, heart issues, transplants, cancer history, major surgeries, smoker status), hospital/city tiers, and healthcare charges.-----
